@@ -1,16 +1,22 @@
-## Hi there 👋
+# Mike Kinn — Digital Solutions Specialist
 
-<!--
-**mikekinn-digital/mikekinn-digital** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Mike Kinn, a Digital Solutions Specialist & Freelance Consultant with 5+ years of experience helping growing businesses build, optimize, and automate their digital operations. I work remotely with clients worldwide.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Website design & development
+- CRM setup and optimization (GoHighLevel, Pipedrive, HubSpot)
+- Workflow & business automation
+- AI integration
+- No-code/low-code apps (Bubble, Glide, Adalo, FlutterFlow)
+- E-commerce (Shopify, Wix, Squarespace)
+- API integrations
+- Lead generation systems
+
+## Portfolio
+
+See my work and services at [Mike Kinn — Digital Solutions Specialist portfolio](https://mikekinn.pages.dev).
+
+## Contact
+
+Email: contact.mikekinnagency@gmail.com
